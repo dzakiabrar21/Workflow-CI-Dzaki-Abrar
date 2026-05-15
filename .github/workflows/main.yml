@@ -24,7 +24,7 @@ jobs:
       - name: Run MLflow Training
         # Langkah ini melakukan re-training otomatis
         run: |
-          mlflow run MLProject_Folder --no-conda
+          mlflow run MLProject_Folder --env-manager local
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v3
